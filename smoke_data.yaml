@@ -1,0 +1,10 @@
+# 微调数据集配置（train_smoke.py 运行时会自动生成/覆盖此文件）
+# 类别统一映射为 1 类 smoke，与 image_detect.py / video_detect.py 的 KEEP_CLS 保持一致
+path: smoke_dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 1
+names:
+  0: smoke
